@@ -2,4 +2,5 @@
   "name": "Gasprice Card",
   "filename": "ha-gasprice-card.js",
   "render_readme": true
+  "homeassistant": "2026.7.0"
 }
