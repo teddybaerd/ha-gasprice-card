@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/icon.png" alt="" width="128">
+</p>
+
 # Gasprice Card
 
 [Deutsch](#deutsch) · [English](#english)
