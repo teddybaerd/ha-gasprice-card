@@ -28,11 +28,17 @@ Die Integration [Tankerkönig](https://www.home-assistant.io/integrations/tanker
 
 ### Installation
 
-#### Marketplace (benutzerdefiniertes Repository)
+#### Marketplace
 
-1. Im Marketplace über das Menü ein benutzerdefiniertes Repository hinzufügen: `https://github.com/teddybaerd/ha-gasprice-card`, Typ **Dashboard**.
-2. „Gasprice Card“ herunterladen.
+[![Repository im Home-Assistant-Marketplace öffnen](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=teddybaerd&repository=ha-gasprice-card&category=plugin)
+
+Oder von Hand:
+
+1. **Einstellungen → Marketplace → Über Link hinzufügen** und `https://github.com/teddybaerd/ha-gasprice-card` eintragen (falls nach dem Typ gefragt wird: **Dashboard**).
+2. „Gasprice Card“ öffnen und installieren.
 3. Browser neu laden (in der App: Frontend-Cache zurücksetzen).
+
+Für Repositorys außerhalb des Katalogs fragt der Marketplace einmalig nach einer GitHub-Verbindung. Unter Home Assistant 2026.10 oder älter führt der Button zu HACS.
 
 #### Manuell
 
@@ -95,11 +101,17 @@ The [Tankerkoenig](https://www.home-assistant.io/integrations/tankerkoenig/) int
 
 ### Installation
 
-#### Marketplace (custom repository)
+#### Marketplace
 
-1. In the Marketplace, add a custom repository from the menu: `https://github.com/teddybaerd/ha-gasprice-card`, type **Dashboard**.
-2. Download "Gasprice Card".
+[![Open this repository in the Home Assistant Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=teddybaerd&repository=ha-gasprice-card&category=plugin)
+
+Or by hand:
+
+1. **Settings → Marketplace → Add from link** and enter `https://github.com/teddybaerd/ha-gasprice-card` (if asked for a type: **Dashboard**).
+2. Open "Gasprice Card" and install it.
 3. Reload your browser (in the app: reset the frontend cache).
+
+For repositories outside the catalog, the Marketplace asks you once to connect GitHub. On Home Assistant 2026.10 or older the button opens HACS.
 
 #### Manual
 
